@@ -1,5 +1,6 @@
-# urban-octo-lamp
-5. pocket control panel that lets developers inspect diffs, enforce security rules, and approve Pull Requests safely from their phone without touching raw servers.
+# Mobile Pull Request Control Panel
+
+A pocket-sized control panel concept for developers to inspect diffs, apply repository rules, and review pull requests from a phone without direct server access.
 
 ---
 
