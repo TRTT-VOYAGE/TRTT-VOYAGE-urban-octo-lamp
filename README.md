@@ -1,3 +1,6 @@
+# Mobile Pull Request Control Panel
+
+A pocket-sized control panel concept for developers to inspect diffs, apply repository rules, and review pull requests from a phone without direct server access.
 # urban-octo-lamp
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
